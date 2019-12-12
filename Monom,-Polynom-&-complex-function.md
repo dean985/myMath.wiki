@@ -85,9 +85,56 @@
 
 ### ComplexFunction class:
 
+`ComplexFunction` class represents a complex function of type `y=Op(f1(x), f2(x))`, where both f1, f2 are functions (`Polynom` , `Monom` or `ComplexFunction`), y and x are real numbers and Op is an operation:
+* `plus` - Addition.
+* `mul` - Multiplication.
+* `div` - Division.
+* `max` - Max.
+* `min` - Min.
+* `comp` - Function composition.
+
 #### Constructors:
 
+1) `public ComplexFunction()` - Default constructor.
+
+2) `public ComplexFunction(String string, function left, function right)` - Constructor that gets 2 functions, and a string. That string will be processed and then determine the type of the operation for the 2 functions.
+
+3) `public ComplexFunction (Operation o, function left, function right)` - Constructor that gets the operation and 2 functions.
+
+4) `public ComplexFunction(function left)` - A constructor that receives only one function. Operation is `none` and `function right` is `null`
+
 #### Methods:
+
+1) `public double f(double x)` - A method to determine the value of 'x' in this ComplexFunction.
+
+2) `public int splitExp (String s, int t)` - A function that is used by `initFromString`. This function splits the expression into two elements.
+
+3) `public function initFromString(String s)` - Method to transform a string from the form of `mul(x,x+2)` to ComplexFunction.
+
+4) `public String toString()` - Inverse function of `initFromString`. Transforms ComplexFunction to a String. 
+
+5) `public function copy()` - Makes deep-copy of ComplexFunction.
+
+6) `public void plus(function f1)` - Adds `f1` to this ComplexFunction.
+
+7) `public void mul(function f1)` - Multiplies f1 and this ComplexFunction.
+
+8) `public void div(function f1)` - Divides this ComplexFunction by function `f1`.
+
+9) `public void max(function f1)` - Maximum method for this ComplexFunction and a function `f1`.
+
+10) `public void min(function f1)` - Minimum method for this ComplexFunction and a function 'f1'.
+
+11) `public void comp(function f1)` - This method wrap the `f1` ComplexFunction with this function: `this.f(f1(x))`.
+
+12) `public boolean equals (Object o)` - This method checks that two function (FROM TYPE complexFunction) are equal by their value.
+
+13) `public function left()` - This method return the `right` function of this ComplexFunction.
+
+14) `public function right()` - This method return the `left` function of this ComplexFunction.
+
+15) `public Operation getOp()` - This method return the `Operation` of this ComplexFunction.
+
 
 
 
