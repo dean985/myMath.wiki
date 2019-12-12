@@ -123,7 +123,7 @@
 
 9) `public void max(function f1)` - Maximum method for this ComplexFunction and a function `f1`.
 
-10) `public void min(function f1)` - Minimum method for this ComplexFunction and a function 'f1'.
+10) `public void min(function f1)` - Minimum method for this ComplexFunction and a function `f1`.
 
 11) `public void comp(function f1)` - This method wrap the `f1` ComplexFunction with this function: `this.f(f1(x))`.
 
