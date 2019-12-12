@@ -6,4 +6,4 @@ The great manuale for the myMath project which let you display functions on grap
 
 to display functions you spouse to use the class `Function_GUI` (more on that class in the manual).
 
-use the 
+save thre
